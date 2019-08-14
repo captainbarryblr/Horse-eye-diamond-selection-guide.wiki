@@ -1,0 +1,12 @@
+Gold jewelry has always been the mainstream product in the jewelry market. There are countless people buying every day, but quite a few people buy gold with a maintenance of value mentality, but they think that gold is tacky and color are not upscale, it seems nouveau riche temperament?
+But how does gold become a cheesy representative? Why do you think so?
+1. Meaning
+Gold used to be a currency that was circulated and used. In ancient times, gold represented wealth. Now, if a person owns a large amount of gold, it naturally has a large fortune; talking about gold is like talking about money. Now young people are talking about pursuing, not go along with the world, and naturally they do not like gold.
+2. Color
+Earthy yellow is the most hateful color of young people. In addition, there are more new products such as platinum and rose gold in the market, and the colors are beautiful and fashionable. Naturally more people are ditching gold for fashionable pet memorial jewelry[[on sale - women](https://www.getnamenecklace.com/)] in other colors.
+According to this, is gold really tacky as scum, is it exclusive to the nouveau riche?
+It is said that people rely on clothes for the Buddha to rely on gold clothes. If you don't choose the right jewelry or match it well, don't blame gold for not looking good. If you choose the right gold jewelry is can show your elegance, and when you get it wrong, you become a nouveau riche.
+What is hollow? It is a kind of engraving technique. It looks very beautiful on the outside, but it is empty inside. Many women will think that gold is not solid or heavy, is it still gold? Be clear first, what you buy is not just gold. If you just want to buy gold, why buy jewelry, isn’t it better to buy gold bars directly?
+What you want to buy is handmade craft and style. The hollow carving of gold will highlight your temperament. Neither the customized necklace[[picture](https://www.getnamenecklace.com/)] nor the bracelet will be outdated. The hollowed out style is more fashionable and looks much better than many solid gold ornaments.
+Pair with other objects
+In the gold jewelry, adding some other materials to the jewelry can not only shows a sense of design, but also highlights the designer's original design style. Women who choose this style of mix and match can also enhance their taste and temperament. Because of the different shades, this jewelry is not all gold. If it is all gold, it will inevitably appear too gaudy, and it can be neutralized by other objects, which can show its extravagance.
