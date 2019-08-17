@@ -1,0 +1,13 @@
+  The "K gold" means that the yellow pure gold jewelry is usually divided into full gold and K gold.
+
+  K gold refers to the alloy of gold and silver, copper and other metals in a certain proportion. "K" is a symbol used internationally to indicate the purity of gold (ie, gold content). In general, the more K gold contains silver, the more green the color. If the proportion of copper is large, the color is purple. In theory, we refer to 100% gold as 24K (24K gold is often considered pure gold, the composition is 100%, but the actual content is 99.99%, which is 23.988K); the calculation method is 100/24.
+
+  National standard: National standard GB11887-89 stipulates that every K gold content is 4.166666%, China's K gold in the early days of New China is 4.15% per K pure gold as calculation of the standard, after 1982, it has been unified with the international standard, the amount of gold per K is 4.166%.
+
+  The K gold traded on the market is mostly 24 K gold, 22 K gold, 18 K gold, 14 K gold and so on. In theory, 100% of gold can be called 24K gold, but in reality it is impossible to have 100% gold, so China stipulates that gold with a content of 99.6% or more (including 99.6%) can be called 24K gold. The K gold content is the general specification of jewelry, and the national gold jewelry under of 9K can't called gold jewelry.
+
+  Some gold my name jewelry[[on sale - women](https://www.getnamenecklace.com/womens-jewelry)] is marked with a text mark. The stipulation is that the gold content of the gold is not less than 990 ‰, and the gold content of the thousand gold is more than 999 ‰. It is usually a representation that divides the weight of gold into 100 parts. For example, if the gold content is 9999, the gold content is 99.99% (999.9‰), and the gold content marked 586 is 58.6% (586‰). The gold traded on the Shanghai Gold Exchange is mainly gold of 9999 and 9995.
+
+  China has regulations on gold product imprints and signage. Generally, it requires production company code, material name, content mark, etc., and no mark is unqualified. The same is true internationally. However, for some particularly small products, it is also allowed to mark.
+
+  For example, 99 gold means "full gold" and 9 gold means "thousands of gold." However, from May 4 this year, the title of the thousands of gold that has been used for 14 years will be canceled, and the gold cheap jewelry online[[picture](https://www.getnamenecklace.com/)] will be unified with the full scale of the gold, and the nominal content. For example, it is labeled 18/24, that is, the color is 18 K (750 ‰); it is labeled 22/24, that is, the color is 22 K (916 ‰).
